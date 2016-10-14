@@ -12,7 +12,7 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m09.png)
 
- 이클립스 왼쪽편에 있는 Project Explorer 에서 Web Content - web.xml 가 있는지 확인해주고 web.xml 더블 클릭.
+ 이클립스 왼켠 Project Explorer 에서 Web Content - web.xml 를 확인하고 web.xml 더블 클릭.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m10.png)
 
@@ -20,4 +20,4 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m11.png)
 
- web.xml 에서 코드를 작성할 때는 이와 같이 하면 된다.
+ web.xml 코드를 작성할 수 있는 에디터가 등장한다.
