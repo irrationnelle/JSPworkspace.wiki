@@ -1,6 +1,6 @@
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m06.png)
 
-한다
+File - New - Dynamic WebProject
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m07.png)
 
