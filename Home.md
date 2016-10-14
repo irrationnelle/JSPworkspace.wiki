@@ -1,3 +1,3 @@
 Welcome to the JSPworkspace wiki!
 
-![](https://github.com/Nerdwin15/imageInWiki-demo/wiki/smiley.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/s1.png)
