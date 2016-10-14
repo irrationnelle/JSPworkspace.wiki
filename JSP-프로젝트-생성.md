@@ -12,12 +12,12 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m09.png)
 
- 이클립스 왼쪽편에 있는 Project Explorer 에서 web.xml 가 있는지 확인해주고 web.xml 더블 클릭.
+ 이클립스 왼쪽편에 있는 Project Explorer 에서 Web Content - web.xml 가 있는지 확인해주고 web.xml 더블 클릭.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m10.png)
 
- 위와 같은 화면이 나오면 아래쪽 source를 클릭해준다.
+ 위와 같은 화면이 나오면 아래쪽 Source를 클릭.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m11.png)
 
- 이제 web.xml에 대한 수정이 가능하다.
+ web.xml 에서 코드를 작성할 때는 이와 같이 하면 된다.
