@@ -1,8 +1,8 @@
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m12.png)
 
- Project Explorer - WebContent - 우클릭 - New - JSP File
+ **Project Explorer - WebContent - 우클릭 - New - JSP File**
 
- JSP 파일의 이름을 적당히 쓰고 Finish
+ JSP 파일의 이름을 적당히 쓰고 **Finish**
 
  그리고 아래와 같이 코드를 작성한다.
 
@@ -33,11 +33,11 @@
 
   하지만 기존에 자바에서 import 하듯 단축키 Ctrl + Shift + O 를 눌러줘도 자동 import가 되지 않는다.
 
-  그래도 Date 클래스의 type 선언 부분에 커서를 위치 시킨 뒤 Ctrl + Space키를 누르면 import가 가능하도록 여러 선택지가 뜬다.
+  이 때, **Date 클래스의 type 선언 부분에 커서를 위치 시킨 뒤 Ctrl + Space키를 누르면** import가 가능하도록 여러 선택지가 뜬다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m14.png)
 
-  여기서 java.util 을 선택해주면 된다.
+  여기서 **java.util** 을 선택해주면 된다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m15.png)
 
