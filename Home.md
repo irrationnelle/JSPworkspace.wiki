@@ -4,3 +4,5 @@ Test
 Test
 
 [Test](https://github.com/irrationnelle/JSPworkspace/wiki/Test)
+
+![Test logo](/img/161014/s1.png)
