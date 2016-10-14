@@ -8,7 +8,7 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m08.png)
 
- 체크 해제가 되어있으면 체크해준다.
+ Generate web.xml deployment descriptor 가 체크 해제가 되어있으면 체크해준다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161014/m09.png)
 
