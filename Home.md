@@ -9,4 +9,4 @@ Test
 
 ![](https://github.com/irrationnelle/JSPworkspace.wiki/img/161014/s1.png)
 
- ![](http://example.com/image.png)
+ ![](http://news20.busan.com/content/image/2016/02/01/20160201000063_0.jpg)
