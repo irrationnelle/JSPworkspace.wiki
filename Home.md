@@ -5,6 +5,6 @@ Test
 
 [Test](https://github.com/irrationnelle/JSPworkspace/wiki/Test)
 
-![Test logo](/img/161014/s1.png)
+![Test logo](/JSPworkspace.wiki//img/161014/s1.png)
 
 ![](https://github.com/irrationnelle/JSPworkspace.wiki/img/161014/s1.png)
