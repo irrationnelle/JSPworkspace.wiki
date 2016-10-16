@@ -1,6 +1,10 @@
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a03.png)
 
-Project Explorer - Java Resource 에 servlet 패키지를 만들고 패키지 내부에 TestServlet 클래스를 만든다.
+Project Explorer에서 작업중인 프로젝트를 우클릭 - Java Resources 에 servlet 패키지를 만들고
+
+패키지 내부에 TestServlet 클래스를 만든다.
+
+해당 클래스에는 다음과 같이 코드를 작성한다.
 
 
 	package servlet;
@@ -41,6 +45,8 @@ Project Explorer - Java Resource 에 servlet 패키지를 만들고 패키지 �
 			
 		}
 	}
+
+위와 같이 코드를 작성한 뒤에는 해당 프로젝트의 WebContent에서 web.xml 파일을 수정해준다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a02.png)
 
