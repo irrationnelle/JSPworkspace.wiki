@@ -46,7 +46,7 @@ Project Explorer에서 작업중인 프로젝트를 우클릭 - Java Resources �
 		}
 	}
 
-위와 같이 코드를 작성한 뒤에는 해당 프로젝트의 WebContent에서 web.xml 파일을 수정해준다.
+위와 같이 코드를 작성한 뒤에는 해당 프로젝트의 WebContent - WEB-INF 에서 web.xml 파일을 수정해준다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a02.png)
 
