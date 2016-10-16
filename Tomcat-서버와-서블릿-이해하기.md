@@ -1,1 +1,9 @@
-정신이 드니 아무도 없었다
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/01.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/02.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/03.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/04.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/05.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/06.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/07.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/08.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/09.png)
