@@ -1,3 +1,5 @@
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a01.png)
+
 	package servlet;
 	
 	import java.io.IOException;
@@ -37,6 +39,7 @@
 		}
 	}
 
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a02.png)
 아래는 xml
 
 	<?xml version="1.0" encoding="UTF-8"?>
