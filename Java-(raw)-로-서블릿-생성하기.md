@@ -46,11 +46,10 @@ Project Explorer에서 작업중인 프로젝트를 우클릭 - Java Resources �
 		}
 	}
 
-위와 같이 코드를 작성한 뒤에는 해당 프로젝트의 WebContent - WEB-INF 에서 web.xml 파일을 수정해준다.
+코드를 작성 후 해당 프로젝트의 WebContent - WEB-INF 에서 web.xml 파일을 다음처럼 수정한다.
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a02.png)
 
-아래는 xml
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
@@ -83,3 +82,9 @@ Project Explorer에서 작업중인 프로젝트를 우클릭 - Java Resources �
 	  </servlet-mapping>
 	  
 	</web-app>
+
+기존 JSP 파일이 서블릿 객체를 자동으로 생성하고 브라우저의 요청을 받으면 어떤 서블릿을 호출할지 알아서 결정한다면,
+
+이런 순수 Java 클래스는 web.xml에 추가적인 코드를 작성하여 서블릿 객체를 수동으로 생성하고, 브라우저의 요청을 받을 경우
+
+어떤 서블릿을 호출할지 작성자가 직접 지정해주어야 한다.
