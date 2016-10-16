@@ -1,4 +1,4 @@
-![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a01.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a03.png)
 
 Project Explorer - Java Resource 에 servlet 패키지를 만들고 패키지 내부에 TestServlet 클래스를 만든다.
 
