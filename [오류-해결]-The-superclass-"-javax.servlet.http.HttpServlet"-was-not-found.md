@@ -4,7 +4,12 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b02.png)
 
- <strong> Libraries 탭 - Add Libraries </strong>
+ <strong> Libraries 탭 - Add Library... </strong>
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b03.png)
+
+ <strong> Server Runtime </strong>
+
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b04.png)
+
+ 자신의 WAS(Web Application Server)[https://ko.wikipedia.org/wiki/%EC%9B%B9_%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98_%EC%84%9C%EB%B2%84] 선택 후 Finish
