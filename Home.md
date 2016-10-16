@@ -11,4 +11,4 @@
 
 ***
 
-* [에러가 날 때](https://github.com/irrationnelle/JSPworkspace/wiki/The-superclass-%22-javax.servlet.http.HttpServlet%22-was-not-found-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C)
+* [The superclass " javax.servlet.http.HttpServlet" was not found 에러가 날 때](https://github.com/irrationnelle/JSPworkspace/wiki/The-superclass-%22-javax.servlet.http.HttpServlet%22-was-not-found-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%A0-%EB%95%8C)
