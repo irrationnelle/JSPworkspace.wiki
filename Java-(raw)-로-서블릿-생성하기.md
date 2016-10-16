@@ -1,4 +1,4 @@
-![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/a01.png)
+
 
 	package servlet;
 	
