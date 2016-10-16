@@ -12,4 +12,4 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b04.png)
 
- 자신의 WAS(Web Application Server)[https://ko.wikipedia.org/wiki/%EC%9B%B9_%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98_%EC%84%9C%EB%B2%84] 선택 후 Finish
+ 자신의 <strong> [WAS(Web Application Server)] </strong>(https://ko.wikipedia.org/wiki/%EC%9B%B9_%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98_%EC%84%9C%EB%B2%84) 선택 (여기서는 Tomcat) 후 Finish
