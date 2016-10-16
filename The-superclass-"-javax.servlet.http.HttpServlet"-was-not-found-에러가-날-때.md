@@ -8,7 +8,7 @@
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b03.png)
 
- <strong> Server Runtime </strong>
+ <strong> Server Runtime - Next </strong>
 
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/161016/b04.png)
 
