@@ -1,4 +1,4 @@
-![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/01.png)
+![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/01.PNG)
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/02.png)
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/03.png)
 ![](https://github.com/irrationnelle/JSPworkspace/wiki/img/servlet_process/04.png)
